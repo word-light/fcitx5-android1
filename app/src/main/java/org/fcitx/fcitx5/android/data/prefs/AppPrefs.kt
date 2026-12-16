@@ -193,7 +193,7 @@ class AppPrefs(private val sharedPreferences: SharedPreferences) {
                 R.string.keyboard_height,
                 R.string.portrait,
                 "keyboard_height_percent",
-                38, // SogaKey: taller default for the 5-row Zhuyin layout
+                33, // SogaKey: 5-row Zhuyin layout, kept short enough to see the app
                 R.string.landscape,
                 "keyboard_height_percent_landscape",
                 49,
